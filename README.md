@@ -1,6 +1,7 @@
 # MiniPLE — Language Model Training Optimization
+📄 [Technical Report](docs/MiniPLE_Technical_Report.pdf)
 
-**Track B · Token efficiency** · [Analysis notebook](analysis/experiment_1.ipynb) · [Training curves](analysis/figures/full_comparison.pdf) · [Checkpoint verification](analysis/data/muon_1e3_full/confirmation.json)
+**Track B · Token efficiency** · [Analysis notebook](analysis/experiment_1.ipynb) · [Training curves](analysis/figures/full_comparison.pdf) · [Checkpoint verification](analysis/data/muon_1e3_full/confirmation.json) 
 
 We trained MiniPLE, a **146.5M-parameter Transformer**, from scratch on one NVIDIA RTX 3090 (24 GB). We tested whether increasing the Muon optimizer's peak learning rate would let the model match the reference validation loss with fewer training tokens.
 
